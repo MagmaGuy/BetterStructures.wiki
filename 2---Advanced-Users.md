@@ -177,3 +177,53 @@ structureType:
 
 Liquid surface structures will spawn on liquids. In the case of the overworld, they will spawn on water, and almost always on oceans. In the case of the Nether, they will spawn in the lava lakes. They will not spawn in the End.
 
+### lowestYLevel
+
+Sets the lowest Y level (altitude) the structure will spawn in.
+
+### highestYLevel
+
+Sets the highest Y level (altitude) the structure will spawn in.
+
+### validWorlds
+
+Sets the list of worlds the structure will spawn in. **If no list is present, it will use all worlds allowed by the plugin**, unless otherwise limited (such as by the environment type or biomes).
+
+### validBiomes
+
+Sets the list of valid biomes the structure will spawn in. **If no list is defined, it will assume every biome is valid!**.
+
+This requires using the list of biomes as defined by the [Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html).
+
+
+### chestEntries
+
+Sets the list of chest entries that chests can have. If a structure has chests, the contents of the chest will be randomized based on this list. If no list exists, chests will not be filled.
+
+This list has a subset of configurations, which are as follows:
+
+#### material
+
+Sets the material using the [Spigot API names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) of the item to potentially drop.
+
+### amount
+
+Sets the amount to drop. This is expressed as a range as follows `amount=MIN-MAX`. As an example, to drop between 1 to 5 items: `amount=1-5`.
+
+### chance
+
+Sets the chance of the item to drop. This is a value between 0 and 1, where 0 is 0%, 1 is 100%  and 0.5 is 50%.
+
+### example
+
+```yml
+chestEntries:
+- material=COAL:amount=2-5:chance=0.02
+- material=BONE:amount=2-5:chance=0.02
+```
+
+Please take note of the specific use of `=` and `:` as separators. This is very format-sensitive.
+
+### serialized
+
+Serialized is a special case for when items have been added to the generator using the lootify command. These values are not readable by humans, and need to be generated from in-game. The serialized option replaces the material option in this case.
