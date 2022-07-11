@@ -62,7 +62,7 @@ Builders can use this to create floors with features such as minecart rails on t
 
 There is a special kind of sign in BetterStructures called spawn sign. If you take a normal sign and place it somewhere, then make sure the first line says `[spawn]` and the second line has the [entity type name following the Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) you will spawn a persistent entity at that location of the defined type.
 
-As an example, if you have a sign that says `[spawn]` on the first line and `[zombie]` on the second line, you will spawn a zombie at that location when the build gets placed. This can also be used for non-living entities such as armorstands or ender crystals.
+As an example, if you have a sign that says `[spawn]` on the first line and `ZOMBIE` on the second line, you will spawn a zombie at that location when the build gets placed. This can also be used for non-living entities such as armorstands or ender crystals.
 
 #### Applying these blocks
 
