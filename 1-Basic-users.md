@@ -11,7 +11,10 @@ These builds can be put in the air, on liquids (regular oceans and lava oceans),
 BetterStructures relies on WorldEdit or FastAsyncWorldEdit (pick one) to past the schematics into your worlds.
 
 If you download WorldEdit make sure you download the correct version for your server - if things aren't pasting correctly odds are you have the wrong version of WorldEdit on!
-Addit
+
+Additionally, EliteMobs is a recommended plugin and necessary if you wish to use the elite packs. Using it means being able to get structures that have whole custom boss fights in them!
+
+Those using the elite packs should also use WorldGuard, as it will protect the combat areas the bosses are in until the bosses are defeated, after which point players will be able to mine that location.
 
 ## Installing pre-made content
 
