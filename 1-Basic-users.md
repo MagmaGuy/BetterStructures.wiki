@@ -11,8 +11,7 @@ These builds can be put in the air, on liquids (regular oceans and lava oceans),
 BetterStructures relies on WorldEdit or FastAsyncWorldEdit (pick one) to past the schematics into your worlds.
 
 If you download WorldEdit make sure you download the correct version for your server - if things aren't pasting correctly odds are you have the wrong version of WorldEdit on!
-
-This is the only requirement.
+Addit
 
 ## Installing pre-made content
 
@@ -22,4 +21,14 @@ Due to the size of schematic files, BetterStructures does not come with builds p
 
 You can also use other existing schematics (you may want to customize them a bit, more on that in the advanced section) or download unofficial packages - or even make your own!
 
-Each download page describes the process for installing content, which is usually simply unzipping the folder and putting it in the `~/plugins/BetterStructures/schematics` directory of your server.
+[You can watch this video for an installation guide for the plugin!](https://www.patreon.com/posts/time-for-some-77982443)
+
+The steps to install the content are quite simple:
+
+1) Download the files from [patreon.com/magmaguy](https://www.patreon.com/magmaguy) or [magmaguy.itch.io](https://magmaguy.itch.io/)
+
+2) Put the zipped files in the imports folder of BetterStructures ( ~/plugins/BetterStructures/imports)
+
+3) Run `/betterstructures reload` from in-game.
+
+You're done!
