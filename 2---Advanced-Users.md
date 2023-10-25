@@ -17,11 +17,13 @@ Reloading allows you to add or remove structures after modifying the files in th
 Placing allows you to see how a build gets placed in the world. This can be useful to see how well it fits, if it has any specific issues and to test mob spawning, among other things. This bypasses specific generator restrictions - if you want to test generators, you will have to do so by flying around and manually verifying it.
 
 
-### /betterstructures lootify <generator>
+### /betterstructures lootify
 
-`/betterstructures lootify <generator> <minamount> <maxamount> <chance>` allows you to add a held item to the loot list of the generator. This allows you to add complex custom items to the loot tables of chests, and possibly to do so with items from various plugins (compatibility should be good, but is not guaranteed).
+`/betterstructures lootify <treasure> <rarity> <minamount> <maxamount> <chance>` allows you to add a held item to the loot list of the generator. This allows you to add complex custom items to the loot tables of chests, and possibly to do so with items from various plugins (compatibility should be good, but is not guaranteed).
 
-If you don't know what a generator is, it is explained in the Customizing Content section.
+Note that treasure is the file name of your treasure file, such as they appear in the treasures folder of BetterStructures.
+
+Rarity is the rarity table that will be used for the roll. When a chest is being filled, each slot that gets filled rolls to see which rarity will be used for the item, and then it will roll inside of that rarity table to see what item from the table gets picked. You can see what the default rarities are inside of the generator configuration files. The default rarities of the plugin are `common`, `rare` and `epic`, and admins can modify existing rarities, add new rarities and even delete specific rarities.
 
 ## Permissions
 
@@ -60,9 +62,28 @@ Builders can use this to create floors with features such as minecart rails on t
 
 #### Spawn signs
 
-There is a special kind of sign in BetterStructures called spawn sign. If you take a normal sign and place it somewhere, then make sure the first line says `[spawn]` and the second line has the [entity type name following the Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) you will spawn a persistent entity at that location of the defined type.
+There is a special kind of sign in BetterStructures called spawn sign.
+
+
+##### Spawning vanilla mobs
+
+If you take a normal sign and place it somewhere, then make sure the first line says `[spawn]` and the second line has the [entity type name following the Spigot API](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) you will spawn a persistent entity at that location of the defined type.
 
 As an example, if you have a sign that says `[spawn]` on the first line and `ZOMBIE` on the second line, you will spawn a zombie at that location when the build gets placed. This can also be used for non-living entities such as armorstands or ender crystals.
+
+##### Spawning Elite Mobs (recommended boss plugin)
+
+BetterStructures also has advanced EliteMobs integration, which allows it to create boss arenas based on builds and spawn signs.
+
+If you take a normal sign and place it somewhere, making the first line [elitemobs] then you can use all other lines to say what boss file to use.
+
+As an example, if you do `[elitemobs]` on the first line and then `test_boss.yml`, on the second line, you will spawn the test boss. If you have a very long filename such as boss_with_very_long_filename.yml, you can break it up into multiple lines, so make line 2 `boss_with_very_` and then line 3 `long_filename.yml` and that will work.
+
+As a reminder, by default the combat arenas will be protected until players kill all the bosses in the build if your server is using WorldGuard.
+
+##### Spawning Mythic Mobs
+
+BetterStructures also has simple MythicMobs integration, which allows it to spawn a mob from MythicMobs into the build. On the first line of a normal sign write `[mythicmobs]`, then on the second line use the mob identified. You can use a number on the third line to set the level of the mob.
 
 #### Applying these blocks
 
